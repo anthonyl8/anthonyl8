@@ -1,5 +1,11 @@
 ## Hi there 👋! I'm Anthony.
 
+- 3rd year Computer Engineering student @ UBC
+- Previously Software Engineer Intern @ Visier and Software Engineer Intern @ Excelar
+- Developing onboard mapping and ground telemetry software for autonomous drones @ UBC Uncrewed Aircraft Systems!
+- Reach me on [LinkedIn](https://www.linkedin.com/in/anthony-h-lu/) or by [email](mailto:anthonylu7678@gmail.com)
+- Check out my [personal website](https://anthonylu.dev/)!
+
 <!--
 **anthonyl8/anthonyl8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
